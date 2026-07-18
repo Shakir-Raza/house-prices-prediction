@@ -34,7 +34,7 @@ plt.savefig('plot2_missing_values.png', dpi=150)
 plt.show()
 print("Plot 2 saved!")
 print("\nTop 10 missing columns:")
-print(missing.head(10))
+print(missing)
 
 # ── 3. Correlation Heatmap (numeric columns) ───────────────
 numeric_cols = train.select_dtypes(include=[np.number])

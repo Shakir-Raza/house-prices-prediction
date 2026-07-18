@@ -36,7 +36,6 @@ plt.show()
 print("Plot 5 saved!")
 
 # ── Plot: Feature Importance ───────────────────────────────
-feat_names = all_data.columns[:n_train] if hasattr(all_data.columns, '__iter__') else range(train_X.shape[1])
 importances = pd.Series(model.feature_importances_,
                          index=all_data.columns).sort_values(ascending=False).head(15)
 

@@ -8,6 +8,9 @@ End-to-end machine learning pipeline that predicts house sale prices
 based on 79 features including size, quality, location, and age.
 
 ## Pipeline
+
+![Architecture Diagram](architecture_houseprice.png)
+
 - Exploratory Data Analysis (EDA) with visualizations
 - Intelligent missing value handling (19 columns)
 - Feature engineering (TotalSF, HouseAge, bathroom counts, etc.)
@@ -28,6 +31,6 @@ based on 79 features including size, quality, location, and age.
 Python, Pandas, NumPy, Scikit-learn, XGBoost, LightGBM, Matplotlib, Seaborn
 
 ## Key Visualizations
-![SalePrice Distribution](plot1_saleprice_distribution.png)
-![Feature Importance](plot6_feature_importance.png)
-![Actual vs Predicted](plot5_actual_vs_predicted.png)
+![SalePrice Distribution](outputs/plot1_saleprice_distribution.png)
+![Feature Importance](outputs/plot6_feature_importance.png)
+![Actual vs Predicted](outputs/plot5_actual_vs_predicted.png)
